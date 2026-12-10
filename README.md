@@ -40,7 +40,7 @@ currently: Turning clinical know-how into small, useful software
 
 | | Project | What it does |
 |---|---|---|
-| 🌐 | **[inawaf.com](https://inawaf.com)** | Personal hub — sci-fi scrollytelling homepage, multilingual (EN · AR · FR · ES) |
+| 🌐 | **[inawaf.com](https://inawaf.com)** | Personal hub — sci-fi scrollytelling homepage, multilingual (EN · AR ) |
 | 🫀 | **[Calc](https://inawaf.com/cal)** | Echocardiography calculators, one clean page per formula |
 | 📦 | **[Drop](https://inawaf.com/up)** | Private, login-protected file drop with auto-expiring uploads |
 | 🚀 | **Space** | Private family dashboard — tasks, habits, reminders, scoring |
